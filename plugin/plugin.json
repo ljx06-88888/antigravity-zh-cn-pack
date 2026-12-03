@@ -1,0 +1,13 @@
+{
+  "name": "zh-cn-pack",
+  "displayName": "Antigravity 中文汉化与本地化增强包 (zh-CN Pack)",
+  "description": "Google Antigravity 简体中文全量汉化规则、中文交互增强、界面菜单/快捷键/斜杠命令中文对照指南及一键 UI 汉化辅助技能包。",
+  "version": "1.0.0",
+  "author": "Antigravity Localization Assistant",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "开启中文导航：查看 Antigravity 2.0 与 IDE 菜单、设置项及斜杠命令的完整中文对照表",
+    "如何在 Antigravity IDE 或桌面端实现菜单界面的简体中文汉化？",
+    "用全中文工作流帮我分析、规划并编写当前项目的代码与注释"
+  ]
+}
